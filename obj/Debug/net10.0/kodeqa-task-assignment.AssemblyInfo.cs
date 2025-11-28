@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("kodeqa-task-assignment")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1fd014848de2646e680723e2756d4ccc3c9f91cf")]
 [assembly: System.Reflection.AssemblyProductAttribute("kodeqa-task-assignment")]
 [assembly: System.Reflection.AssemblyTitleAttribute("kodeqa-task-assignment")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

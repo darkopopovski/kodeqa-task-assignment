@@ -40,7 +40,7 @@ CREATE TABLE product (
     ID INT IDENTITY(1,1) PRIMARY KEY,
     name NVARCHAR(255) NULL,
     description NVARCHAR(255) NULL,
-    quanitity INT NULL
+    quantity INT NULL
 );
 ```
 
